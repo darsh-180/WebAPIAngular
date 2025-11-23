@@ -1,0 +1,20 @@
+<p>edit-details works!</p>
+<h1>Edit Details</h1>
+<div>
+    <div>
+        <label>Name:
+            <input [(ngModel)]="studentData.Name" placeholder="Name" />
+        </label>
+        <br>
+         <label>Age:
+            <input [(ngModel)]="studentData.Age" placeholder="Age" />
+        </label>
+        <br>
+         <label>Mark:
+            <input [(ngModel)]="studentData.mark" placeholder="Mark" />
+        </label>
+        <br>
+    </div>
+    <button (click)="updateProduct()">Update</button>
+    <button routerLink="/AllDetails/">Goto Home</button>
+</div>

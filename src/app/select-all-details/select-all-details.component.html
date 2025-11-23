@@ -1,0 +1,34 @@
+<h1>select-all-details works!</h1>
+<button [routerLink]="['/ins']">Insert Details</button>
+<div class="container">
+    <table class="table">
+        <thead>
+            <tr>
+                <th>
+                    Name
+                </th>
+                <th>Age</th>
+                <th>Mark</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let p of Getdata">
+                <td>{{p.Name}}</td>
+                <td>{{p.Age}}</td>
+                <td>{{p.mark}}</td>
+                <td>
+                    <!-- <button class="delete" title="delete student" (click)="delete(p.Id)">Delete</button> -->
+                    <a (click)="delete(p.Id)">Delete</a>
+
+                    <!-- <a class="delete" title="delete student" [routerLink]="['/delete',p.Id]">Delete</a> -->
+                </td>
+                <td>
+                  <a [routerLink]="['/select-details-id',p.Id]">Details</a>
+                </td>
+                <td>
+                  <a [routerLink]="['/editdetails',p.Id]">Edit</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>

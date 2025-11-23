@@ -1,0 +1,24 @@
+<h1>insert student details </h1>
+<div>
+    <div>
+        <label >Name:
+            <input type="text" [(ngModel)]="studentData.Name" placeholder="Name" id="uname" name="uname"
+            required #uname="ngModel"/>
+            <span NgIf="uname.Invalid" class="text-danger">
+                *
+            </span>
+        </label>
+        <br>
+        <label>Age:
+            <input type="number" [(ngModel)]="studentData.Age" placeholder="Age" [min]="18" [max]="80" />
+        </label>
+        <br>
+        <label>Mark:
+            <input type="number" [(ngModel)]="studentData.mark" placeholder="Mark" required/>
+        </label>
+        <br>
+        
+        <!-- AddStudentData() is a method of insertdb ts page -->
+        <button (click)="AddStudentData()">Save</button>   
+    </div>
+</div>
